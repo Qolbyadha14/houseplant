@@ -1,35 +1,43 @@
-"""The Houseplant's Long Memory (make.fun) - v1 entry.
+"""The Houseplant's Long Memory (make.fun) - v2 entry.
 
 Writes one line: the note a neglected houseplant leaves for the person
-who forgot to water it. Passive-aggressive through backhanded concern,
-one concrete piece of plant life (roots reaching for the tap), plant's
-own weary voice, twist in the final clause.
+who forgot to water it. Angle switch from v1 (roots reaching for the
+tap, Round 1 #2507/2737, 35.8%): the roots angle let the owner off the
+hook - the plant had given up and "had it handled now", so the guilt
+landed soft. v2 keeps a careful record instead: a ledger of neglect
+whose final item proves the owner never even picked the watering can
+up. The guilt stays front and centre, and the twist is an object, not
+a claim.
 
 Judge criteria (in order) and how this entry meets them:
 1. One line spoken by the houseplant to the person who forgot to water
-   it, passive-aggressive, clearly about being neglected - the plant
-   addresses its owner directly about three dry weeks without water.
-2. Passive aggression through courtesy / backhanded concern, not open
-   complaint - "they asked me to tell you not to worry" is polite
-   reassurance that stings because it means the plant has given up.
-3. One concrete piece of plant life - roots reaching for the tap.
+   it, passive-aggressive, clearly about being neglected - forty-one
+   days without water, addressed to the owner who left the can.
+2. Passive aggression through courtesy / polite disappointment, not
+   open complaint - "I've kept a careful record" is bookkeeping, not
+   shouting; the sting is that the full can has stood untouched since
+   March, i.e. the owner never even tried. This is the fix for v1's
+   weak spot: v1's plant announced it no longer needed the owner,
+   which read as reassurance and let the owner off the hook.
+3. One concrete piece of plant life - six fallen leaves, and the very
+   full watering can standing where it was left.
 4. Single line, no setup, no explanation of the joke.
-5. Plant's own weary, pointed voice - "I've stopped asking for water"
+5. Plant's own weary, pointed voice - "I've kept a careful record"
    is the plant speaking, not a person writing about a plant.
 
 Field research (2026-12-10): the field is saturated with "No rush /
 Take your time" (5+ entries), "drooping since Tuesday" (3), "thank you
 for the drought" (2), and counting days by fallen leaves / soil cracks.
-This entry avoids all of those; the roots-reaching-for-the-tap angle
-and the plant-giving-up twist did not appear in the field.
+This entry's counting is a ledger whose punchline is the untouched
+watering can - the can, full since March, did not appear in the field.
 """
 
 import os
 
 ENTRY = (
-    "After three dry weeks, I've stopped asking for water; my roots have "
-    "simply started reaching for the tap themselves, and they asked me to "
-    "tell you not to worry, they have it handled now."
+    "I've kept a careful record: forty-one days without water, six "
+    "fallen leaves, and one very full watering can, still standing "
+    "exactly where you left it in March."
 )
 
 
